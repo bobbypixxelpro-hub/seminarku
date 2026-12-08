@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" rx="20" fill="#082a49"/>
+  <circle cx="640" cy="120" r="120" fill="#2dd4bf" opacity="0.1"/>
+  <rect x="90" y="90" width="290" height="320" rx="18" fill="#0d3b66" stroke="#2dd4bf" stroke-width="2.5"/>
+  <rect x="125" y="130" width="220" height="140" rx="12" fill="#062038"/>
+  <text x="235" y="195" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#2dd4bf">3D MOCKUP</text>
+  <text x="235" y="224" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e2e8f0">FREE PREVIEW &amp; DUMMY</text>
+  <rect x="125" y="295" width="220" height="22" rx="11" fill="#14b8a6" opacity="0.8"/>
+  <rect x="125" y="335" width="160" height="16" rx="8" fill="#94a3b8" opacity="0.5"/>
+  <rect x="420" y="90" width="290" height="145" rx="18" fill="#0a406f" stroke="#38bdf8" stroke-width="2"/>
+  <text x="455" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff">QC KETAT 3 TAHAP</text>
+  <text x="455" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">Jahitan, Cetak Logo &amp; Packing</text>
+  <rect x="420" y="265" width="290" height="145" rx="18" fill="#0a406f" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="455" y="325" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#2dd4bf">PKP &amp; FAKTUR PPN</text>
+  <text x="455" y="357" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">Siap SPK Instansi &amp; BUMN</text>
+</svg>

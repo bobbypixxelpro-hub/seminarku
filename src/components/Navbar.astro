@@ -1,0 +1,66 @@
+---
+import { productCategories as navCategories } from '@/data/catalog';
+
+const pathname = Astro.url.pathname;
+
+const isActive = (path: string, exact = false) =>
+  exact ? pathname === path : pathname === path || pathname.startsWith(`${path}/`);
+---
+
+<header id="header" class="header d-flex align-items-center fixed-top no-print">
+  <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+    <a href="/" class="logo d-flex align-items-center me-auto me-xl-0" aria-label="SeminarKu Beranda">
+      <svg class="logo-emblem" width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="20" cy="20" r="18" stroke="#2dd4bf" stroke-width="2.5" fill="#0b2540" />
+        <path d="M13 15.5C13 13.8431 14.3431 12.5 16 12.5H24C25.6569 12.5 27 13.8431 27 15.5V21.5C27 23.1569 25.6569 24.5 24 24.5H18.5L14 28V24.2C13.38 23.65 13 22.85 13 21.5V15.5Z" fill="#2dd4bf" />
+        <text x="20" y="21" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="800" fill="#060606">SK</text>
+      </svg>
+      <span class="logo-wordmark">
+        <span class="brand-main">SEMINAR</span><span class="brand-accent">KU</span>
+      </span>
+    </a>
+
+    <nav id="navmenu" class="navmenu" aria-label="Navigasi Utama">
+      <ul>
+        <li><a href="/" class={isActive('/', true) ? 'active' : ''}>Beranda</a></li>
+        <li><a href="/tentang-kami" class={isActive('/tentang-kami') ? 'active' : ''}>Tentang Kami</a></li>
+        <li><a href="/layanan" class={isActive('/layanan') ? 'active' : ''}>Layanan</a></li>
+        <li><a href="/katalog" class={isActive('/katalog') ? 'active' : ''}>Katalog</a></li>
+        <li><a href="/portofolio" class={isActive('/portofolio') ? 'active' : ''}>Portofolio</a></li>
+        <li class="dropdown">
+          <a href="/produk" class={isActive('/produk') ? 'active' : ''}>
+            <span>Produk</span>
+            <svg class="toggle-dropdown" width="12" height="12" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z" />
+            </svg>
+          </a>
+          <ul>
+            <li><a href="/produk">Semua Produk Custom</a></li>
+            {navCategories.map((cat) => (
+              <li><a href={`/produk?kategori=${cat.slug}`}>{cat.name}</a></li>
+            ))}
+          </ul>
+        </li>
+        <li><a href="/blog" class={isActive('/blog') ? 'active' : ''}>Blog</a></li>
+        <li><a href="/galeri" class={isActive('/galeri') ? 'active' : ''}>Galeri</a></li>
+      </ul>
+      <button type="button" class="mobile-nav-toggle d-xl-none" aria-label="Toggle navigasi" aria-expanded="false">
+        <svg class="icon-menu" width="26" height="26" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
+        </svg>
+        <svg class="icon-close d-none" width="24" height="24" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+        </svg>
+      </button>
+    </nav>
+
+    <a class="btn-getstarted" href="/minta-penawaran">
+      <span>Penawaran</span>
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+        <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8" />
+      </svg>
+    </a>
+
+  </div>
+</header>

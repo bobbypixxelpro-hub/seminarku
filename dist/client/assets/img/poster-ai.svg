@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061629"/>
+      <stop offset="100%" stop-color="#0d4a84"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g1)"/>
+  <circle cx="660" cy="110" r="140" fill="#f1c232" opacity="0.14"/>
+  <circle cx="130" cy="370" r="110" fill="#38bdf8" opacity="0.12"/>
+  <g stroke="#f1c232" stroke-width="2" opacity="0.45" fill="none">
+    <circle cx="580" cy="230" r="70"/>
+    <circle cx="580" cy="230" r="105" stroke-dasharray="8 6"/>
+    <line x1="480" y1="230" x2="680" y2="230"/>
+    <line x1="580" y1="130" x2="580" y2="330"/>
+  </g>
+  <rect x="60" y="72" width="170" height="32" rx="16" fill="#f1c232"/>
+  <text x="145" y="93" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#060606">TEKNOLOGI &amp; AI</text>
+  <text x="60" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff">Artificial Intelligence</text>
+  <text x="60" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="#f1c232">untuk Kampus &amp; Industri</text>
+  <text x="60" y="265" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#cbd5e1">Studi Kasus, Arsitektur Sistem &amp; Demo Praktis</text>
+  <rect x="60" y="340" width="220" height="44" rx="22" fill="#060606" stroke="#f1c232" stroke-width="1.5"/>
+  <text x="170" y="367" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#f1c232">SEMINARKU SERIES</text>
+</svg>

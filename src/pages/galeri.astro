@@ -1,0 +1,51 @@
+---
+import MainLayout from '@/layouts/MainLayout.astro';
+import { portfolioItems as items } from '@/data/catalog';
+
+const tabs = ['Semua', ...Array.from(new Set(items.map((i) => i.category)))];
+---
+
+<MainLayout title="Galeri Produk & Dokumentasi — SeminarKu">
+  <section class="sk-page-header">
+    <div class="container-xl">
+      <span class="sk-section-tag">DOKUMENTASI PRODUKSI</span>
+      <h1 class="h2 fw-bold text-white mb-2">Galeri Produk &amp; Dokumentasi</h1>
+      <p class="text-light-muted mb-0">Dokumentasi pengerjaan seminar kit, corporate gift, dan suvenir instansi untuk berbagai proyek di Indonesia.</p>
+    </div>
+  </section>
+
+  <section class="sk-section-navy py-5">
+    <div class="container-xl">
+      <div class="sk-filter-pills mb-4">
+        {tabs.map((tab, idx) => (
+          <button type="button" class={`sk-filter-pill ${idx === 0 ? 'active' : ''}`} data-portfolio-filter={idx === 0 ? 'all' : tab}>
+            {tab}
+          </button>
+        ))}
+      </div>
+
+      <div class="row g-4 mb-5">
+        {items.map((item) => (
+          <div class="col-sm-6 col-lg-4" data-portfolio-card data-portfolio-cat={item.category}>
+            <div class="sk-portfolio-card">
+              <img src={item.image || '/assets/img/kit-eksklusif.svg'} alt={item.title} class="sk-portfolio-img" />
+              <div class="p-3">
+                <span class="sk-cat-pill mb-2 d-inline-block">{item.category}</span>
+                <h2 class="h6 fw-bold text-white mb-1">{item.title}</h2>
+                <p class="small text-light-muted mb-0">{item.client_name} &bull; {item.tag_3 || item.tag_2}</p>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div class="sk-cta-strip d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-3">
+        <div>
+          <h2 class="h5 fw-bold text-white mb-1">Butuh Sampel Mockup 3D atau Penawaran Harga Resmi?</h2>
+          <p class="small text-light-muted mb-0">Kirim logo instansi Anda dan dapatkan preview visual produk secara gratis.</p>
+        </div>
+        <a href="/minta-penawaran" class="btn sk-btn-gold flex-shrink-0">Minta Mockup &amp; Penawaran</a>
+      </div>
+    </div>
+  </section>
+</MainLayout>

@@ -1,0 +1,25 @@
+import { e as createComponent, k as renderComponent, r as renderTemplate, m as maybeRenderHead, g as addAttribute } from '../chunks/astro/server_BaKeJJqI.mjs';
+import 'piccolore';
+import { g as getProductsWithCategory, $ as $$MainLayout, a as productCategories, f as formatRupiah } from '../chunks/MainLayout_zTAebKvN.mjs';
+export { renderers } from '../renderers.mjs';
+
+const $$Katalog = createComponent(($$result, $$props, $$slots) => {
+  const products = getProductsWithCategory();
+  return renderTemplate`${renderComponent($$result, "MainLayout", $$MainLayout, { "title": "Katalog Produk & Souvenir B2B 2026 \u2014 SeminarKu" }, { "default": ($$result2) => renderTemplate` ${maybeRenderHead()}<section class="sk-page-header"> <div class="container-xl"> <span class="sk-section-tag">E-KATALOG B2B 2026</span> <h1 class="h2 fw-bold text-white mb-2">Pusat Katalog Produk &amp; Souvenir B2B 2026</h1> <p class="text-light-muted mb-0">Ringkasan daftar SKU custom, minimal pemesanan (MOQ), material, serta harga estimasi untuk perencanaan RAB acara Anda.</p> </div> </section> <section class="sk-section-navy py-5"> <div class="container-xl"> <div class="row g-4 mb-5"> ${productCategories.slice(0, 6).map((cat) => renderTemplate`<div class="col-md-6 col-lg-4"> <div class="sk-navy-card h-100 d-flex flex-column"> <span class="sk-cat-pill mb-2 align-self-start">${cat.name}</span> <p class="small text-light-muted flex-grow-1 mb-3">${cat.description}</p> <a${addAttribute(`/produk?kategori=${cat.slug}`, "href")} class="btn btn-sm sk-btn-outline align-self-start">Buka Produk ${cat.name} &rarr;</a> </div> </div>`)} </div> <div class="sk-navy-card mb-5"> <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3"> <h2 class="h5 fw-bold text-white mb-0">Tabel Ringkasan Harga &amp; MOQ Katalog 2026</h2> <button type="button" class="btn btn-sm sk-btn-outline no-print" onclick="window.print()">Cetak Daftar Katalog</button> </div> <div class="table-responsive"> <table class="table table-dark table-hover align-middle mb-0 small"> <thead> <tr> <th>Produk</th> <th>Kategori</th> <th>Material</th> <th>MOQ</th> <th>Estimasi Harga Mulai</th> <th class="text-end">Aksi</th> </tr> </thead> <tbody> ${products.map((p) => renderTemplate`<tr> <td class="fw-semibold">${p.name}</td> <td><span class="sk-cat-pill">${p.category_name}</span></td> <td>${p.material}</td> <td>${p.moq} unit</td> <td class="fw-bold" style="color: var(--accent-bright);">${formatRupiah(p.price_start)}</td> <td class="text-end"> <a${addAttribute(`/produk/${p.slug}`, "href")} class="btn btn-sm sk-btn-outline">Detail</a> </td> </tr>`)} </tbody> </table> </div> </div> <div class="row g-4 align-items-center"> <div class="col-lg-6"> <h2 class="h4 fw-bold text-white mb-3">Minta Penawaran Harga &amp; Sampel Fisik (RFQ)</h2> <p class="text-light-muted">
+Isi formulir singkat di samping untuk mendapatkan dokumen penawaran resmi (SPH) dalam format PDF lengkap dengan opsi paket hemat maupun premium sesuai anggaran Anda.
+</p> <ul class="sk-check-list small text-light-muted"> <li>Gratis mockup 3D dengan logo perusahaan/instansi.</li> <li>Penawaran harga bertingkat sesuai jumlah pesanan.</li> <li>Dukungan SPK, termin, dan Faktur Pajak PPN 11%.</li> </ul> </div> <div class="col-lg-6"> <div class="sk-form-card"> <h3 class="h5 fw-bold mb-3">Formulir RFQ Cepat</h3> <form action="/minta-penawaran" method="POST"> <div class="row g-3"> <div class="col-md-6"> <label class="form-label small fw-semibold">Nama PIC <span class="text-danger">*</span></label> <input type="text" name="pic_name" class="form-control" required> </div> <div class="col-md-6"> <label class="form-label small fw-semibold">Instansi / Perusahaan <span class="text-danger">*</span></label> <input type="text" name="company_name" class="form-control" required> </div> <div class="col-md-6"> <label class="form-label small fw-semibold">Email <span class="text-danger">*</span></label> <input type="email" name="email" class="form-control" required> </div> <div class="col-md-6"> <label class="form-label small fw-semibold">WhatsApp / Telepon <span class="text-danger">*</span></label> <input type="tel" name="phone" class="form-control" required> </div> <div class="col-md-8"> <label class="form-label small fw-semibold">Kategori / Paket</label> <input type="text" name="product_category" value="Paket Seminar Kit Custom" class="form-control" required> </div> <div class="col-md-4"> <label class="form-label small fw-semibold">Estimasi Qty</label> <input type="number" name="quantity" value="100" min="10" class="form-control" required> </div> <div class="col-12"> <button type="submit" class="btn sk-btn-gold w-100">Kirim Permintaan Penawaran</button> </div> </div> </form> </div> </div> </div> </div> </section> ` })}`;
+}, "D:/furniture/src/pages/katalog.astro", void 0);
+
+const $$file = "D:/furniture/src/pages/katalog.astro";
+const $$url = "/katalog";
+
+const _page = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
+  __proto__: null,
+  default: $$Katalog,
+  file: $$file,
+  url: $$url
+}, Symbol.toStringTag, { value: 'Module' }));
+
+const page = () => _page;
+
+export { page };

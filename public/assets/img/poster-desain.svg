@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g3)"/>
+  <rect x="520" y="95" width="200" height="250" rx="18" fill="#ffffff" opacity="0.1" stroke="#f1c232" stroke-width="2"/>
+  <rect x="545" y="125" width="150" height="24" rx="6" fill="#f1c232" opacity="0.85"/>
+  <rect x="545" y="170" width="150" height="75" rx="8" fill="#ffffff" opacity="0.2"/>
+  <rect x="545" y="265" width="90" height="20" rx="10" fill="#f1c232" opacity="0.65"/>
+  <rect x="60" y="72" width="180" height="32" rx="16" fill="#f1c232"/>
+  <text x="150" y="93" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#060606">DESAIN &amp; KREATIF</text>
+  <text x="60" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff">Antarmuka Web Modern</text>
+  <text x="60" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="#f1c232">&amp; Ramah Pengguna</text>
+  <text x="60" y="265" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#cbd5e1">Layout Responsif, Sistem Desain &amp; Usabilitas</text>
+  <rect x="60" y="340" width="220" height="44" rx="22" fill="#060606" stroke="#f1c232" stroke-width="1.5"/>
+  <text x="170" y="367" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#f1c232">SEMINARKU DESIGN</text>
+</svg>

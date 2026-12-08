@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1c2c"/>
+      <stop offset="100%" stop-color="#0f5132"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g4)"/>
+  <circle cx="630" cy="220" r="110" fill="#f1c232" opacity="0.16"/>
+  <path d="M580 265 L630 165 L680 265 Z" fill="#f1c232" opacity="0.7"/>
+  <rect x="60" y="72" width="220" height="32" rx="16" fill="#f1c232"/>
+  <text x="170" y="93" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#060606">PENGEMBANGAN KARIER</text>
+  <text x="60" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff">Komunikasi Profesional</text>
+  <text x="60" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="#f1c232">&amp; Kesiapan Karier</text>
+  <text x="60" y="265" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#cbd5e1">CV Berbasis Pencapaian &amp; Simulasi Wawancara</text>
+  <rect x="60" y="340" width="220" height="44" rx="22" fill="#060606" stroke="#f1c232" stroke-width="1.5"/>
+  <text x="170" y="367" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#f1c232">SEMINARKU CAREER</text>
+</svg>
