@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
-  <rect width="160" height="160" rx="80" fill="#0a406f"/>
-  <circle cx="80" cy="60" r="28" fill="#f1c232"/>
-  <path d="M32 140 C32 108 128 108 128 140" fill="#f1c232"/>
-  <text x="80" y="68" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#060606">RP</text>
-</svg>
